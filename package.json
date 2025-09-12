@@ -2,19 +2,16 @@
   "name": "com.cakeu.ui",
   "version": "1.0.0",
   "displayName": "CakeUI",
-  "description": "Get started with building Canvas UIs with this package of backend helpers, systems and prebuilt examples",
+  "description": "Build Unity UIs faster with this package of backend helpers, systems and prebuilt examples",
   "unity": "6000.0",
   "license":"MIT",
-  "licensesUrl": "https://cakeu.dev/cakeui-license",
-  "documentationUrl": "https://cakeu.dev/cakeui-docs",
-  "changelogUrl": "https://cakeu.dev/cakeui-changelog",
  "keywords": [
     "canvas",
     "ui"
   ],
   "author": {
     "name": "Edward 'cakeu' Diconi",
-    "email": "eduardiconi@gmail.com",
+    "email": "edward@cakeu.com",
     "url": "https://cakeu.dev/"
   }
 }
